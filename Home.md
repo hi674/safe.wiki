@@ -1,1 +1,1 @@
-This is a story of a activist
+This is a story of a activist who was forced out of campaigning, university education and writing through intimidation, spying and eventually attempts on my life. It forced me to destroy much of, actually all of years of carefully researched work. It is a true story
