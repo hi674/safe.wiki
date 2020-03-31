@@ -6,4 +6,4 @@ This is not a message of how terror, corruption and ignorance controls society, 
 
 I was upon, intimidated and neatly abducted and killed at a UK university by a combination of Chinese students, Chinese teachers and Chinese people from outside the university. The names and university are not yet mentioned.
 
-To simplify, I was targeted for, advocating environmental conservation, including the Amazin
+To simplify, I was targeted for, advocating environmental conservation, including the Amazon
