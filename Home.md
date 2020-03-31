@@ -2,4 +2,8 @@ This is a story of a activist who was forced out of campaigning, university educ
 
 I am now forced to almost never leave my home. The Chinese and bandits are continuing to intimidate me at home. Even after the murder attepts, they pose on dating sites, rev past my house and post malicious and threatening content online. I require 24/7 police protection. I am trying to find peace and justice through raising awareness of the hate I have experienced and continue to experience, imposed for writing and speaking for equality, environmental justice and being anti-invasion of Iraq. I am an environmentalist. I have worked in conservation and the organic food industry for years. I have previously discussed modern politics, direct democracy, the Swiss political system and citizen involvement in politics. 
 
-This is not a message of how terror, corruption and if ignorance 
+This is not a message of how terror, corruption and ignorance controls society, but also hope. By working with others with decency, commitment, patience and honesty it is possible to stand up to evil. With persistence, one day kindness will win and they may see the light. 
+
+I was upon, intimidated and neatly abducted and killed at a UK university by a combination of Chinese students, Chinese teachers and Chinese people from outside the university. The names and university are not yet mentioned.
+
+To simplify, I was targeted for, advocating environmental conservation, including the Amazin
